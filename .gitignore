@@ -1,0 +1,57 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+secrets/
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Agent runtime
+runtime_data/
+memory_store/
+vector_store/
+checkpoints/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Local models
+models/local/
+
+# Generated outputs
+artifacts/
+outputs/
+
+# Logs
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
